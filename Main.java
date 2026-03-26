@@ -35,6 +35,47 @@ public class Main {
 	    
 	    
 	    
+	    Libro libro4 = new Libro("pinocho","miriam", 45446, 2);
+	   
+
+	    
+	    System.out.println("Mostrando datos del libro 4: ");
+	    libro4.MostrarDatos();
+	    
+	   
+	        
+	       
+	    Libro libro5 = new Libro("pablito clavo un clavito","pablito", 85456, 1);
+	    
+	    System.out.println("Mostrando datos del libro 5: ");
+	    libro5.MostrarDatos();
+	    
+	   
+	    
+	          
+	    Libro libro6 = new Libro("zeus","kratos", 45346, 1);
+	    
+	   
+	    
+	    System.out.println("Mostrando datos del libro 6: ");
+	    libro6.MostrarDatos();
+
+	    
+	   
+	    
+	    
+	    
+	    
+	    
+	    
+	    
+	    
+	    Libro libro7 = new Libro("hercules","coliseo", 78456, 2);
+
+	    
+	    System.out.println("Mostrando datos del libro 7: ");
+	    libro7.MostrarDatos();
+	    
 	    
 	    
 	    
