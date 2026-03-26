@@ -15,6 +15,11 @@ public class Main {
 	    libro1.Prestamo();
 	    libro1.Prestamo();
 	    libro1.Prestamo();
+	    libro1.Devolucion();
+	    
+	    
+	    
+	    
 	    
 	    System.out.println("Mostrando datos del libro 1: ");
 	    libro1.MostrarDatos();
